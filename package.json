@@ -20,7 +20,7 @@
     "@mantine/next": "^6.0.22",
     "@tabler/icons-react": "^3.31.0",
     "gsap": "^3.13.0",
-    "next": "15.3.2",
+    "next": "15.3.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-horizontal-scrolling-menu": "^8.2.0",
